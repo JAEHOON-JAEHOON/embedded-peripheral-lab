@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embedded-peripheral-lab"
+version = "0.1.0"
+description = "Portable SPI transactions and reference peripheral drivers"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["embedded_peripherals*"]
